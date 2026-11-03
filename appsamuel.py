@@ -301,6 +301,24 @@ def tabela_mes_percentual(linhas, periodos):
     return pd.DataFrame(linhas, columns=cols)
 
 
+def adicionar_acumulado_tabela(linhas, periodos):
+    """Acumulado horizontal por conta, restrito aos meses selecionados no filtro.
+
+    Percentuais são recalculados pela base acumulada, nunca somados.
+    """
+    if not linhas:
+        return pd.DataFrame(columns=["CONTA", "ACUMULADO", "ACUMULADO %"])
+    base = sum(float(linhas[0][1 + 2 * i]) for i in range(len(periodos)))
+    registros = []
+    for linha in linhas:
+        total = sum(float(linha[1 + 2 * i]) for i in range(len(periodos)))
+        percentual = total / base * 100 if base else 0.0
+        registros.append(list(linha) + [total, percentual])
+    tabela = tabela_mes_percentual(registros, periodos)
+    tabela.columns = ["CONTA"] + [c for p in periodos for c in (p, f"{p}%")] + ["ACUMULADO", "ACUMULADO %"]
+    return tabela
+
+
 def formatar_tabela_valor_percentual(df):
     out = df.copy()
     for c in out.columns:
@@ -404,61 +422,34 @@ def formatar_pivot_valores(pivot, periodos):
 
 
 def adicionar_painel_variacao(pivot, periodos):
-    """Adiciona alertas por linha quando algum mês supera a média dos meses com movimento."""
-    if pivot.empty:
-        return pivot.copy()
+    """Sinaliza na própria célula da conta oscilações relevantes da série mensal.
 
+    Compara meses com movimento com sua média; requer ao menos 2 meses
+    com movimento, evitando alertas artificiais com amostra insuficiente.
+    """
     out = pivot.copy()
-    status_lista = []
-    desvio_lista = []
-    meses_alerta_lista = []
-
+    if out.empty or not periodos:
+        return out
+    nome_coluna = "Plano de contas"
+    if nome_coluna not in out.columns:
+        return out
+    rotulos = []
     for _, linha in out.iterrows():
         valores = pd.to_numeric(linha[periodos], errors="coerce").fillna(0)
-        valores_com_movimento = valores[valores != 0]
-
-        if valores_com_movimento.empty:
-            status_lista.append("🟢 Normal")
-            desvio_lista.append(0.0)
-            meses_alerta_lista.append("")
-            continue
-
-        media = valores_com_movimento.mean()
-        if media == 0:
-            status_lista.append("🟢 Normal")
-            desvio_lista.append(0.0)
-            meses_alerta_lista.append("")
-            continue
-
-        variacoes = ((valores - media) / abs(media)) * 100
-        meses_acima_20 = [p for p in periodos if valores[p] != 0 and variacoes[p] > 20]
-        maior_desvio = max([variacoes[p] for p in periodos if valores[p] != 0], default=0.0)
-
-        if maior_desvio > 35:
-            status = "🚨 Verificar"
-        elif maior_desvio > 20:
-            status = "🟡 Oscilação"
-        else:
-            status = "🟢 Normal"
-
-        status_lista.append(status)
-        desvio_lista.append(float(max(maior_desvio, 0)))
-        meses_alerta_lista.append(", ".join(meses_acima_20))
-
-    out.insert(0, "Status", status_lista)
-    out["Maior aumento vs. média"] = desvio_lista
-    out["Meses acima de 20%"] = meses_alerta_lista
+        ativos = valores[valores != 0]
+        alerta = False
+        if len(ativos) >= 2:
+            media = ativos.mean()
+            if abs(media) > 1e-9:
+                desvio_max = ((ativos - media).abs() / abs(media) * 100).max()
+                alerta = bool(desvio_max > 35)
+        rotulos.append(f"{linha[nome_coluna]} ⚠️" if alerta else str(linha[nome_coluna]))
+    out[nome_coluna] = rotulos
     return out
 
 
 def formatar_painel_variacao(pivot, periodos):
-    out = pivot.copy()
-    for c in periodos + ["TOTAL"]:
-        if c in out.columns:
-            out[c] = out[c].apply(moeda)
-    if "Maior aumento vs. média" in out.columns:
-        out["Maior aumento vs. média"] = out["Maior aumento vs. média"].apply(perc)
-    return out
+    return formatar_pivot_valores(pivot, periodos)
 
 
 def mostrar_drill_conta(df, conta_resultado, periodos, chave_unica=""):
@@ -470,7 +461,7 @@ def mostrar_drill_conta(df, conta_resultado, periodos, chave_unica=""):
     st.markdown("**Consolidado por Plano de Contas**")
     consolidado = montar_pivot(dados, ["Plano de contas"], periodos)
     painel_consolidado = adicionar_painel_variacao(consolidado, periodos)
-    st.caption("🟢 Normal: até 20% | 🟡 Oscilação: acima de 20% até 35% | 🚨 Verificar: acima de 35% da média dos meses com movimento")
+    st.caption("⚠️ Indica oscilação superior a 35% em relação à média dos meses com movimento (mínimo de 2 meses).")
     st.dataframe(formatar_painel_variacao(painel_consolidado, periodos), use_container_width=True, hide_index=True)
 
     st.markdown("**Detalhamento por descrição dentro do Plano de Contas**")
@@ -2613,7 +2604,7 @@ if pagina == "DRE":
     k3.metric("Margem Bruta", moeda(margem_bruta_total), perc(margem_bruta_pct))
     k4.metric("Resultado DRE", moeda(resultado_total), perc(resultado_pct))
 
-    dre_formatada = formatar_tabela_valor_percentual(tabela_mes_percentual(linhas, periodos))
+    dre_formatada = formatar_tabela_valor_percentual(adicionar_acumulado_tabela(linhas, periodos))
     botao_pdf_dashboard(
         "dashboard_dre.pdf",
         "Dashboard DRE Gerencial",
@@ -2699,7 +2690,7 @@ elif pagina == "DFC":
     k2.metric("Saídas acumuladas", moeda(saidas_total))
     k3.metric("Resultado Caixa", moeda(resultado_caixa_total), perc(resultado_caixa_pct))
 
-    dfc_formatada = formatar_tabela_valor_percentual(tabela_mes_percentual(linhas, periodos))
+    dfc_formatada = formatar_tabela_valor_percentual(adicionar_acumulado_tabela(linhas, periodos))
     botao_pdf_dashboard(
         "dashboard_dfc.pdf",
         "Dashboard DFC Gerencial",
