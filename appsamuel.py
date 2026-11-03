@@ -314,9 +314,8 @@ def adicionar_acumulado_tabela(linhas, periodos):
         total = sum(float(linha[1 + 2 * i]) for i in range(len(periodos)))
         percentual = total / base * 100 if base else 0.0
         registros.append(list(linha) + [total, percentual])
-    tabela = tabela_mes_percentual(registros, periodos)
-    tabela.columns = ["CONTA"] + [c for p in periodos for c in (p, f"{p}%")] + ["ACUMULADO", "ACUMULADO %"]
-    return tabela
+    colunas = ["CONTA"] + [c for p in periodos for c in (p, f"{p}%")] + ["ACUMULADO", "ACUMULADO %"]
+    return pd.DataFrame(registros, columns=colunas)
 
 
 def formatar_tabela_valor_percentual(df):
