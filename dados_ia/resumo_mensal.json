@@ -1,0 +1,122 @@
+[
+  {
+    "periodo": "ABR/26",
+    "receita_cmv_RECEITA": 245520.0,
+    "receita_cmv_CMV": 57016.43,
+    "recebimentos_RECEBIMENTO": 527526.82,
+    "confirmadas_Valor total": 459292.54000000004,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "AGO/26",
+    "receita_cmv_RECEITA": 530527.95,
+    "receita_cmv_CMV": 94411.04000000001,
+    "recebimentos_RECEBIMENTO": 267018.01,
+    "confirmadas_Valor total": 312869.42,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "DEZ/25",
+    "receita_cmv_RECEITA": 138334.68,
+    "receita_cmv_CMV": 39750.37,
+    "recebimentos_RECEBIMENTO": 435865.55,
+    "confirmadas_Valor total": 434460.85,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "DEZ/26",
+    "receita_cmv_RECEITA": 0.0,
+    "receita_cmv_CMV": 0.0,
+    "recebimentos_RECEBIMENTO": 0.0,
+    "confirmadas_Valor total": 0.0,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "FEV/26",
+    "receita_cmv_RECEITA": 345288.16000000003,
+    "receita_cmv_CMV": 62828.43000000001,
+    "recebimentos_RECEBIMENTO": 250162.0,
+    "confirmadas_Valor total": 284441.72,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "JAN/26",
+    "receita_cmv_RECEITA": 335339.82,
+    "receita_cmv_CMV": 88534.95,
+    "recebimentos_RECEBIMENTO": 500736.16,
+    "confirmadas_Valor total": 348078.12,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "JUL/26",
+    "receita_cmv_RECEITA": 189781.5,
+    "receita_cmv_CMV": 50962.87,
+    "recebimentos_RECEBIMENTO": 348641.81,
+    "confirmadas_Valor total": 361857.74,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "JUN/26",
+    "receita_cmv_RECEITA": 237100.0,
+    "receita_cmv_CMV": 55986.57000000001,
+    "recebimentos_RECEBIMENTO": 513675.95,
+    "confirmadas_Valor total": 514914.95999999996,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "MAI/26",
+    "receita_cmv_RECEITA": 560674.1900000001,
+    "receita_cmv_CMV": 140557.13999999998,
+    "recebimentos_RECEBIMENTO": 121857.17,
+    "confirmadas_Valor total": 337803.0,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "MAR/26",
+    "receita_cmv_RECEITA": 280611.77,
+    "receita_cmv_CMV": 70520.53,
+    "recebimentos_RECEBIMENTO": 341181.38,
+    "confirmadas_Valor total": 361890.91000000003,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "NOV/25",
+    "receita_cmv_RECEITA": 253240.76,
+    "receita_cmv_CMV": 43731.69,
+    "recebimentos_RECEBIMENTO": 274442.93,
+    "confirmadas_Valor total": 372423.13,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "NOV/26",
+    "receita_cmv_RECEITA": 0.0,
+    "receita_cmv_CMV": 0.0,
+    "recebimentos_RECEBIMENTO": 248203.03,
+    "confirmadas_Valor total": 308183.9,
+    "atrasadas_Valor total": 16916.67
+  },
+  {
+    "periodo": "OUT/25",
+    "receita_cmv_RECEITA": 633628.39,
+    "receita_cmv_CMV": 198711.78000000003,
+    "recebimentos_RECEBIMENTO": 400036.93000000005,
+    "confirmadas_Valor total": 371871.2,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "OUT/26",
+    "receita_cmv_RECEITA": 160000.0,
+    "receita_cmv_CMV": 53870.770000000004,
+    "recebimentos_RECEBIMENTO": 352090.11,
+    "confirmadas_Valor total": 334316.33999999997,
+    "atrasadas_Valor total": 0.0
+  },
+  {
+    "periodo": "SET/26",
+    "receita_cmv_RECEITA": 571105.0,
+    "receita_cmv_CMV": 120892.31,
+    "recebimentos_RECEBIMENTO": 370578.91,
+    "confirmadas_Valor total": 359348.27999999997,
+    "atrasadas_Valor total": 0.0
+  }
+]

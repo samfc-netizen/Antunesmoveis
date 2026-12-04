@@ -1,0 +1,1996 @@
+{
+  "fonte": "CONTAS A PAGAR SAMUEL ANTUNES.xlsx",
+  "sha256_excel": "2f726cc7e7c5e07a1e40108ebc961e1d9bc2e7b4351732605e950611777ddba0",
+  "sha256_app": "764120a780fbf6483bb5d5cba8a89226e802ee9662c35bf9dd691316aba6b09d",
+  "atualizado_utc": "2026-12-04T16:26:14.745993+00:00",
+  "tabelas": {
+    "originais/aba_01": {
+      "colunas": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "linhas": 4584,
+      "arquivos": [
+        "originais/aba_01/00001.json",
+        "originais/aba_01/00002.json",
+        "originais/aba_01/00003.json",
+        "originais/aba_01/00004.json",
+        "originais/aba_01/00005.json",
+        "originais/aba_01/00006.json",
+        "originais/aba_01/00007.json",
+        "originais/aba_01/00008.json",
+        "originais/aba_01/00009.json",
+        "originais/aba_01/00010.json",
+        "originais/aba_01/00011.json",
+        "originais/aba_01/00012.json",
+        "originais/aba_01/00013.json",
+        "originais/aba_01/00014.json",
+        "originais/aba_01/00015.json",
+        "originais/aba_01/00016.json",
+        "originais/aba_01/00017.json",
+        "originais/aba_01/00018.json",
+        "originais/aba_01/00019.json",
+        "originais/aba_01/00020.json",
+        "originais/aba_01/00021.json",
+        "originais/aba_01/00022.json",
+        "originais/aba_01/00023.json",
+        "originais/aba_01/00024.json",
+        "originais/aba_01/00025.json",
+        "originais/aba_01/00026.json",
+        "originais/aba_01/00027.json",
+        "originais/aba_01/00028.json",
+        "originais/aba_01/00029.json",
+        "originais/aba_01/00030.json",
+        "originais/aba_01/00031.json",
+        "originais/aba_01/00032.json",
+        "originais/aba_01/00033.json",
+        "originais/aba_01/00034.json",
+        "originais/aba_01/00035.json",
+        "originais/aba_01/00036.json",
+        "originais/aba_01/00037.json",
+        "originais/aba_01/00038.json",
+        "originais/aba_01/00039.json",
+        "originais/aba_01/00040.json",
+        "originais/aba_01/00041.json",
+        "originais/aba_01/00042.json",
+        "originais/aba_01/00043.json",
+        "originais/aba_01/00044.json",
+        "originais/aba_01/00045.json",
+        "originais/aba_01/00046.json"
+      ],
+      "aba": "relatorio_contas_pagar",
+      "cabecalho_na_primeira_linha": true
+    },
+    "originais/aba_02": {
+      "colunas": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "linhas": 114,
+      "arquivos": [
+        "originais/aba_02/00001.json",
+        "originais/aba_02/00002.json"
+      ],
+      "aba": "BASE",
+      "cabecalho_na_primeira_linha": true
+    },
+    "originais/aba_03": {
+      "colunas": [
+        "0",
+        "1",
+        "2"
+      ],
+      "linhas": 16,
+      "arquivos": [
+        "originais/aba_03/00001.json"
+      ],
+      "aba": "RECEBIMENTO",
+      "cabecalho_na_primeira_linha": true
+    },
+    "originais/aba_04": {
+      "colunas": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "linhas": 58,
+      "arquivos": [
+        "originais/aba_04/00001.json"
+      ],
+      "aba": "PROJETOS",
+      "cabecalho_na_primeira_linha": true
+    },
+    "tratados/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 4585,
+      "arquivos": [
+        "tratados/contas/00001.json",
+        "tratados/contas/00002.json",
+        "tratados/contas/00003.json",
+        "tratados/contas/00004.json",
+        "tratados/contas/00005.json",
+        "tratados/contas/00006.json",
+        "tratados/contas/00007.json",
+        "tratados/contas/00008.json",
+        "tratados/contas/00009.json",
+        "tratados/contas/00010.json",
+        "tratados/contas/00011.json",
+        "tratados/contas/00012.json",
+        "tratados/contas/00013.json",
+        "tratados/contas/00014.json",
+        "tratados/contas/00015.json",
+        "tratados/contas/00016.json",
+        "tratados/contas/00017.json",
+        "tratados/contas/00018.json",
+        "tratados/contas/00019.json",
+        "tratados/contas/00020.json",
+        "tratados/contas/00021.json",
+        "tratados/contas/00022.json",
+        "tratados/contas/00023.json",
+        "tratados/contas/00024.json",
+        "tratados/contas/00025.json",
+        "tratados/contas/00026.json",
+        "tratados/contas/00027.json",
+        "tratados/contas/00028.json",
+        "tratados/contas/00029.json",
+        "tratados/contas/00030.json",
+        "tratados/contas/00031.json",
+        "tratados/contas/00032.json",
+        "tratados/contas/00033.json",
+        "tratados/contas/00034.json",
+        "tratados/contas/00035.json",
+        "tratados/contas/00036.json",
+        "tratados/contas/00037.json",
+        "tratados/contas/00038.json",
+        "tratados/contas/00039.json",
+        "tratados/contas/00040.json",
+        "tratados/contas/00041.json",
+        "tratados/contas/00042.json",
+        "tratados/contas/00043.json",
+        "tratados/contas/00044.json",
+        "tratados/contas/00045.json",
+        "tratados/contas/00046.json"
+      ]
+    },
+    "periodos/sem_periodo/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 3,
+      "arquivos": [
+        "periodos/sem_periodo/contas/00001.json"
+      ]
+    },
+    "periodos/ABR-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 319,
+      "arquivos": [
+        "periodos/ABR-26/contas/00001.json",
+        "periodos/ABR-26/contas/00002.json",
+        "periodos/ABR-26/contas/00003.json",
+        "periodos/ABR-26/contas/00004.json"
+      ]
+    },
+    "periodos/AGO-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 341,
+      "arquivos": [
+        "periodos/AGO-26/contas/00001.json",
+        "periodos/AGO-26/contas/00002.json",
+        "periodos/AGO-26/contas/00003.json",
+        "periodos/AGO-26/contas/00004.json"
+      ]
+    },
+    "periodos/DEZ-25/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 393,
+      "arquivos": [
+        "periodos/DEZ-25/contas/00001.json",
+        "periodos/DEZ-25/contas/00002.json",
+        "periodos/DEZ-25/contas/00003.json",
+        "periodos/DEZ-25/contas/00004.json"
+      ]
+    },
+    "periodos/FEV-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 323,
+      "arquivos": [
+        "periodos/FEV-26/contas/00001.json",
+        "periodos/FEV-26/contas/00002.json",
+        "periodos/FEV-26/contas/00003.json",
+        "periodos/FEV-26/contas/00004.json"
+      ]
+    },
+    "periodos/JAN-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 265,
+      "arquivos": [
+        "periodos/JAN-26/contas/00001.json",
+        "periodos/JAN-26/contas/00002.json",
+        "periodos/JAN-26/contas/00003.json"
+      ]
+    },
+    "periodos/JUL-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 312,
+      "arquivos": [
+        "periodos/JUL-26/contas/00001.json",
+        "periodos/JUL-26/contas/00002.json",
+        "periodos/JUL-26/contas/00003.json",
+        "periodos/JUL-26/contas/00004.json"
+      ]
+    },
+    "periodos/JUN-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 301,
+      "arquivos": [
+        "periodos/JUN-26/contas/00001.json",
+        "periodos/JUN-26/contas/00002.json",
+        "periodos/JUN-26/contas/00003.json",
+        "periodos/JUN-26/contas/00004.json"
+      ]
+    },
+    "periodos/MAI-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 302,
+      "arquivos": [
+        "periodos/MAI-26/contas/00001.json",
+        "periodos/MAI-26/contas/00002.json",
+        "periodos/MAI-26/contas/00003.json",
+        "periodos/MAI-26/contas/00004.json"
+      ]
+    },
+    "periodos/MAR-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 359,
+      "arquivos": [
+        "periodos/MAR-26/contas/00001.json",
+        "periodos/MAR-26/contas/00002.json",
+        "periodos/MAR-26/contas/00003.json",
+        "periodos/MAR-26/contas/00004.json"
+      ]
+    },
+    "periodos/NOV-25/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 330,
+      "arquivos": [
+        "periodos/NOV-25/contas/00001.json",
+        "periodos/NOV-25/contas/00002.json",
+        "periodos/NOV-25/contas/00003.json",
+        "periodos/NOV-25/contas/00004.json"
+      ]
+    },
+    "periodos/NOV-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 289,
+      "arquivos": [
+        "periodos/NOV-26/contas/00001.json",
+        "periodos/NOV-26/contas/00002.json",
+        "periodos/NOV-26/contas/00003.json"
+      ]
+    },
+    "periodos/OUT-25/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 391,
+      "arquivos": [
+        "periodos/OUT-25/contas/00001.json",
+        "periodos/OUT-25/contas/00002.json",
+        "periodos/OUT-25/contas/00003.json",
+        "periodos/OUT-25/contas/00004.json"
+      ]
+    },
+    "periodos/OUT-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 313,
+      "arquivos": [
+        "periodos/OUT-26/contas/00001.json",
+        "periodos/OUT-26/contas/00002.json",
+        "periodos/OUT-26/contas/00003.json",
+        "periodos/OUT-26/contas/00004.json"
+      ]
+    },
+    "periodos/SET-26/contas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 344,
+      "arquivos": [
+        "periodos/SET-26/contas/00001.json",
+        "periodos/SET-26/contas/00002.json",
+        "periodos/SET-26/contas/00003.json",
+        "periodos/SET-26/contas/00004.json"
+      ]
+    },
+    "tratados/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 4582,
+      "arquivos": [
+        "tratados/confirmadas/00001.json",
+        "tratados/confirmadas/00002.json",
+        "tratados/confirmadas/00003.json",
+        "tratados/confirmadas/00004.json",
+        "tratados/confirmadas/00005.json",
+        "tratados/confirmadas/00006.json",
+        "tratados/confirmadas/00007.json",
+        "tratados/confirmadas/00008.json",
+        "tratados/confirmadas/00009.json",
+        "tratados/confirmadas/00010.json",
+        "tratados/confirmadas/00011.json",
+        "tratados/confirmadas/00012.json",
+        "tratados/confirmadas/00013.json",
+        "tratados/confirmadas/00014.json",
+        "tratados/confirmadas/00015.json",
+        "tratados/confirmadas/00016.json",
+        "tratados/confirmadas/00017.json",
+        "tratados/confirmadas/00018.json",
+        "tratados/confirmadas/00019.json",
+        "tratados/confirmadas/00020.json",
+        "tratados/confirmadas/00021.json",
+        "tratados/confirmadas/00022.json",
+        "tratados/confirmadas/00023.json",
+        "tratados/confirmadas/00024.json",
+        "tratados/confirmadas/00025.json",
+        "tratados/confirmadas/00026.json",
+        "tratados/confirmadas/00027.json",
+        "tratados/confirmadas/00028.json",
+        "tratados/confirmadas/00029.json",
+        "tratados/confirmadas/00030.json",
+        "tratados/confirmadas/00031.json",
+        "tratados/confirmadas/00032.json",
+        "tratados/confirmadas/00033.json",
+        "tratados/confirmadas/00034.json",
+        "tratados/confirmadas/00035.json",
+        "tratados/confirmadas/00036.json",
+        "tratados/confirmadas/00037.json",
+        "tratados/confirmadas/00038.json",
+        "tratados/confirmadas/00039.json",
+        "tratados/confirmadas/00040.json",
+        "tratados/confirmadas/00041.json",
+        "tratados/confirmadas/00042.json",
+        "tratados/confirmadas/00043.json",
+        "tratados/confirmadas/00044.json",
+        "tratados/confirmadas/00045.json",
+        "tratados/confirmadas/00046.json"
+      ]
+    },
+    "periodos/ABR-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 319,
+      "arquivos": [
+        "periodos/ABR-26/confirmadas/00001.json",
+        "periodos/ABR-26/confirmadas/00002.json",
+        "periodos/ABR-26/confirmadas/00003.json",
+        "periodos/ABR-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/AGO-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 341,
+      "arquivos": [
+        "periodos/AGO-26/confirmadas/00001.json",
+        "periodos/AGO-26/confirmadas/00002.json",
+        "periodos/AGO-26/confirmadas/00003.json",
+        "periodos/AGO-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/DEZ-25/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 393,
+      "arquivos": [
+        "periodos/DEZ-25/confirmadas/00001.json",
+        "periodos/DEZ-25/confirmadas/00002.json",
+        "periodos/DEZ-25/confirmadas/00003.json",
+        "periodos/DEZ-25/confirmadas/00004.json"
+      ]
+    },
+    "periodos/FEV-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 323,
+      "arquivos": [
+        "periodos/FEV-26/confirmadas/00001.json",
+        "periodos/FEV-26/confirmadas/00002.json",
+        "periodos/FEV-26/confirmadas/00003.json",
+        "periodos/FEV-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/JAN-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 265,
+      "arquivos": [
+        "periodos/JAN-26/confirmadas/00001.json",
+        "periodos/JAN-26/confirmadas/00002.json",
+        "periodos/JAN-26/confirmadas/00003.json"
+      ]
+    },
+    "periodos/JUL-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 312,
+      "arquivos": [
+        "periodos/JUL-26/confirmadas/00001.json",
+        "periodos/JUL-26/confirmadas/00002.json",
+        "periodos/JUL-26/confirmadas/00003.json",
+        "periodos/JUL-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/JUN-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 301,
+      "arquivos": [
+        "periodos/JUN-26/confirmadas/00001.json",
+        "periodos/JUN-26/confirmadas/00002.json",
+        "periodos/JUN-26/confirmadas/00003.json",
+        "periodos/JUN-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/MAI-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 302,
+      "arquivos": [
+        "periodos/MAI-26/confirmadas/00001.json",
+        "periodos/MAI-26/confirmadas/00002.json",
+        "periodos/MAI-26/confirmadas/00003.json",
+        "periodos/MAI-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/MAR-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 359,
+      "arquivos": [
+        "periodos/MAR-26/confirmadas/00001.json",
+        "periodos/MAR-26/confirmadas/00002.json",
+        "periodos/MAR-26/confirmadas/00003.json",
+        "periodos/MAR-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/NOV-25/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 330,
+      "arquivos": [
+        "periodos/NOV-25/confirmadas/00001.json",
+        "periodos/NOV-25/confirmadas/00002.json",
+        "periodos/NOV-25/confirmadas/00003.json",
+        "periodos/NOV-25/confirmadas/00004.json"
+      ]
+    },
+    "periodos/NOV-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 289,
+      "arquivos": [
+        "periodos/NOV-26/confirmadas/00001.json",
+        "periodos/NOV-26/confirmadas/00002.json",
+        "periodos/NOV-26/confirmadas/00003.json"
+      ]
+    },
+    "periodos/OUT-25/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 391,
+      "arquivos": [
+        "periodos/OUT-25/confirmadas/00001.json",
+        "periodos/OUT-25/confirmadas/00002.json",
+        "periodos/OUT-25/confirmadas/00003.json",
+        "periodos/OUT-25/confirmadas/00004.json"
+      ]
+    },
+    "periodos/OUT-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 313,
+      "arquivos": [
+        "periodos/OUT-26/confirmadas/00001.json",
+        "periodos/OUT-26/confirmadas/00002.json",
+        "periodos/OUT-26/confirmadas/00003.json",
+        "periodos/OUT-26/confirmadas/00004.json"
+      ]
+    },
+    "periodos/SET-26/confirmadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 344,
+      "arquivos": [
+        "periodos/SET-26/confirmadas/00001.json",
+        "periodos/SET-26/confirmadas/00002.json",
+        "periodos/SET-26/confirmadas/00003.json",
+        "periodos/SET-26/confirmadas/00004.json"
+      ]
+    },
+    "tratados/atrasadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 3,
+      "arquivos": [
+        "tratados/atrasadas/00001.json"
+      ]
+    },
+    "periodos/NOV-26/atrasadas": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 3,
+      "arquivos": [
+        "periodos/NOV-26/atrasadas/00001.json"
+      ]
+    },
+    "tratados/sem_classificacao": {
+      "colunas": [
+        "Código",
+        "Destinado à",
+        "CPF",
+        "CNPJ",
+        "Descrição",
+        "Plano de contas",
+        "Centro de custo",
+        "Forma de pagamento",
+        "Conta bancária",
+        "Data de vencimento",
+        "Data de competência",
+        "Data de confirmação",
+        "Situação",
+        "Valor",
+        "Desconto",
+        "Juros",
+        "Valor total",
+        "NF-e",
+        "Loja",
+        "Descrição consolidada",
+        "ANO",
+        "MES_NUM",
+        "PERIODO_CONFIRMACAO",
+        "PERIODO_VENCIMENTO",
+        "PERIODO",
+        "PLANO_NORM",
+        "CONTA_RESULTADO",
+        "CONTA_RESULTADO_NORM"
+      ],
+      "linhas": 0,
+      "arquivos": []
+    },
+    "tratados/base": {
+      "colunas": [
+        "PLANO",
+        "CONTA_RESULTADO",
+        "PLANO_NORM"
+      ],
+      "linhas": 114,
+      "arquivos": [
+        "tratados/base/00001.json",
+        "tratados/base/00002.json"
+      ]
+    },
+    "tratados/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 57,
+      "arquivos": [
+        "tratados/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/ABR-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 5,
+      "arquivos": [
+        "periodos/ABR-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/AGO-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 5,
+      "arquivos": [
+        "periodos/AGO-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/DEZ-25/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 2,
+      "arquivos": [
+        "periodos/DEZ-25/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/FEV-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 5,
+      "arquivos": [
+        "periodos/FEV-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/JAN-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 4,
+      "arquivos": [
+        "periodos/JAN-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/JUL-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 4,
+      "arquivos": [
+        "periodos/JUL-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/JUN-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 4,
+      "arquivos": [
+        "periodos/JUN-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/MAI-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 7,
+      "arquivos": [
+        "periodos/MAI-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/MAR-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 4,
+      "arquivos": [
+        "periodos/MAR-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/NOV-25/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/NOV-25/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/OUT-25/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 5,
+      "arquivos": [
+        "periodos/OUT-25/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/OUT-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 4,
+      "arquivos": [
+        "periodos/OUT-26/receita_cmv/00001.json"
+      ]
+    },
+    "periodos/SET-26/receita_cmv": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 7,
+      "arquivos": [
+        "periodos/SET-26/receita_cmv/00001.json"
+      ]
+    },
+    "tratados/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 15,
+      "arquivos": [
+        "tratados/recebimentos/00001.json"
+      ]
+    },
+    "periodos/ABR-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/ABR-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/AGO-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/AGO-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/DEZ-25/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/DEZ-25/recebimentos/00001.json"
+      ]
+    },
+    "periodos/DEZ-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/DEZ-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/FEV-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/FEV-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/JAN-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/JAN-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/JUL-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/JUL-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/JUN-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/JUN-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/MAI-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/MAI-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/MAR-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/MAR-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/NOV-25/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/NOV-25/recebimentos/00001.json"
+      ]
+    },
+    "periodos/NOV-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/NOV-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/OUT-25/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/OUT-25/recebimentos/00001.json"
+      ]
+    },
+    "periodos/OUT-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/OUT-26/recebimentos/00001.json"
+      ]
+    },
+    "periodos/SET-26/recebimentos": {
+      "colunas": [
+        "MÊS",
+        "RECEBIMENTO",
+        "ANO",
+        "PERIODO"
+      ],
+      "linhas": 1,
+      "arquivos": [
+        "periodos/SET-26/recebimentos/00001.json"
+      ]
+    },
+    "tratados/projetos": {
+      "colunas": [
+        "PROJETO",
+        "RECEITA",
+        "CMV",
+        "CMV %",
+        "MARKUP",
+        "MARGEM B R$",
+        "MARGEM B %",
+        "MÊS",
+        "ANO"
+      ],
+      "linhas": 57,
+      "arquivos": [
+        "tratados/projetos/00001.json"
+      ]
+    }
+  }
+}
